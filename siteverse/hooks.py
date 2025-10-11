@@ -1,7 +1,7 @@
 app_name = "siteverse"
 app_title = "SiteVerse"
 app_publisher = "aditya@sanskartechnolab.com"
-app_description = "Master Site"
+app_description = "SiteVerse"
 app_email = "aditya@sanskartechnolab.com"
 app_license = "mit"
 
