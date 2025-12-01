@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-05 11:46:23.595537",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_fnhs",
+  "data_sync_reference",
+  "synced_doctype",
+  "records_synced",
+  "target_site",
+  "error_message",
+  "column_break_eouo",
+  "status",
+  "start_time",
+  "end_time",
+  "duration_minutes",
+  "synced_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "data_sync_reference",
+   "fieldtype": "Link",
+   "label": "Data Sync Reference",
+   "options": "Data Sync"
+  },
+  {
+   "fieldname": "synced_doctype",
+   "fieldtype": "Data",
+   "label": "Synced Doctype"
+  },
+  {
+   "fieldname": "records_synced",
+   "fieldtype": "Int",
+   "label": "Records Synced"
+  },
+  {
+   "fieldname": "column_break_eouo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nQueued\nSuccess\nFailed\nPartial Success"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "error_message",
+   "fieldtype": "Small Text",
+   "label": "Error Message"
+  },
+  {
+   "fieldname": "synced_by",
+   "fieldtype": "Link",
+   "label": "Synced By",
+   "options": "User"
+  },
+  {
+   "fieldname": "target_site",
+   "fieldtype": "Data",
+   "label": "Target Site"
+  },
+  {
+   "fieldname": "section_break_fnhs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "duration_minutes",
+   "fieldtype": "Float",
+   "label": "Duration (Minutes)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-17 12:31:19.082108",
+ "modified_by": "Administrator",
+ "module": "SiteVerse",
+ "name": "Data Sync Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

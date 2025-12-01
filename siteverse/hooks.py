@@ -148,23 +148,28 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"siteverse.tasks.all"
-# 	],
-# 	"daily": [
-# 		"siteverse.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"siteverse.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"siteverse.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"siteverse.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+     "cron": {
+        "0 7 * * *": [
+            "siteverse.siteverse.doctype.data_sync.data_sync.update_repeat_sync_data"
+        ]
+    },
+	# "all": [
+	# 	"siteverse.tasks.all"
+	# ],
+	# "daily": [
+	# 	"siteverse.tasks.daily"
+	# ],
+	# "hourly": [
+	# 	"siteverse.tasks.hourly"
+	# ],
+	# "weekly": [
+	# 	"siteverse.tasks.weekly"
+	# ],
+	# "monthly": [
+	# 	"siteverse.tasks.monthly"
+	# ],
+}
 
 # Testing
 # -------
